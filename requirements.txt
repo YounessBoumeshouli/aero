@@ -1,0 +1,10 @@
+apache-airflow-providers-postgres
+pandas
+numpy
+scikit-learn
+sentence-transformers
+chromadb
+psycopg2-binary
+streamlit
+plotly
+matplotlib
