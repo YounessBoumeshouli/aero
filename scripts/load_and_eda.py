@@ -3,9 +3,8 @@ import pandas as pd
 import matplotlib.pyplot as plt
 from datasets import load_dataset
 
-# Configuration
 DATASET_NAME = "7Xan7der7/us_airline_sentiment"
-OUTPUT_DIR = "data"  # Dossier où sauvegarder les graphiques
+OUTPUT_DIR = "data"
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
 
@@ -44,7 +43,7 @@ def load_and_analyze():
     plt.figure(figsize=(8, 5))
     class_counts.plot(kind='bar', color=['#ff9999', '#66b3ff', '#99ff99'])
     plt.title('Distribution des Sentiments (Classes)')
-    plt.xlabel('Label (0=Neg, 1=Neu, 2=Pos généralement)')
+    plt.xlabel('Label (0 = Neg, 1 = Neu, 2=Pos généralement)')
     plt.ylabel('Nombre d\'avis')
     plt.xticks(rotation=0)
     plt.grid(axis='y', linestyle='--', alpha=0.7)
