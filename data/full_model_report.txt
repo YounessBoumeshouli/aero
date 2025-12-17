@@ -1,0 +1,63 @@
+📊 RAPPORT DÉTAILLÉ DES PERFORMANCES - AEROSTREAM
+============================================================
+
+MODEL: Logistic Regression
+ACCURACY: 0.7496
+------------------------------
+              precision    recall  f1-score   support
+
+    Negative       0.90      0.78      0.84      1835
+     Neutral       0.53      0.67      0.59       616
+    Positive       0.63      0.73      0.68       472
+
+    accuracy                           0.75      2923
+   macro avg       0.69      0.73      0.70      2923
+weighted avg       0.78      0.75      0.76      2923
+
+============================================================
+
+MODEL: SVM (Linear)
+ACCURACY: 0.7547
+------------------------------
+              precision    recall  f1-score   support
+
+    Negative       0.90      0.79      0.84      1835
+     Neutral       0.54      0.67      0.60       616
+    Positive       0.64      0.75      0.69       472
+
+    accuracy                           0.75      2923
+   macro avg       0.69      0.73      0.71      2923
+weighted avg       0.78      0.75      0.76      2923
+
+============================================================
+
+MODEL: Random Forest
+ACCURACY: 0.7400
+------------------------------
+              precision    recall  f1-score   support
+
+    Negative       0.73      0.98      0.84      1835
+     Neutral       0.78      0.25      0.37       616
+    Positive       0.80      0.44      0.57       472
+
+    accuracy                           0.74      2923
+   macro avg       0.77      0.56      0.59      2923
+weighted avg       0.75      0.74      0.70      2923
+
+============================================================
+
+MODEL: Decision Tree
+ACCURACY: 0.6415
+------------------------------
+              precision    recall  f1-score   support
+
+    Negative       0.76      0.77      0.77      1835
+     Neutral       0.40      0.39      0.40       616
+    Positive       0.47      0.47      0.47       472
+
+    accuracy                           0.64      2923
+   macro avg       0.54      0.54      0.54      2923
+weighted avg       0.64      0.64      0.64      2923
+
+============================================================
+
