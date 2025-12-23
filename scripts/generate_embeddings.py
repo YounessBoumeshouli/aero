@@ -12,7 +12,7 @@ MODEL_NAME = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
 def generate_embeddings():
     print("Démarrage de la vectorisation...")
 
-    # 1. Vérification de l'entrée
+    # 1. Vérifiction de l'entrée
     if not os.path.exists(INPUT_FILE):
         print(f" Erreur : Le fichier {INPUT_FILE} n'existe pas.")
         return

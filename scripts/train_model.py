@@ -13,10 +13,10 @@ from sklearn.tree import DecisionTreeClassifier
 from sklearn.metrics import accuracy_score, classification_report, confusion_matrix
 
 # --- CONFIGURATION ---
-INPUT_FILE = "data/embeddings_data.pkl"
-MODEL_OUTPUT_FILE = "data/sentiment_model.pkl"
-REPORT_TEXT_FILE = "data/full_model_report.txt"  # Nouveau fichier rapport
-METRICS_IMAGE = "data/all_models_confusion_matrices.png"  # Nouvelle image comparative
+INPUT_FILE = "data/embeddings_data_e5.pkl"
+MODEL_OUTPUT_FILE = "data/sentiment_model_e5.pkl"
+REPORT_TEXT_FILE = "data/full_model_report_e5.txt"  # Nouveau fichier rapport
+METRICS_IMAGE = "data/all_models_confusion_matrices_e5.png"  # Nouvelle image comparative
 
 
 def train_and_evaluate_all():
