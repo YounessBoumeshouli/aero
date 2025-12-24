@@ -26,7 +26,6 @@ RUN python -c "import nltk; nltk.download('stopwords')"
 
 # Copy application code
 COPY main.py .
-
 # Expose port
 EXPOSE 8004
 

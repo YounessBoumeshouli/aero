@@ -12,7 +12,6 @@ nltk.download('stopwords')
 stop_words = set(stopwords.words('english'))
 
 model = joblib.load("/app/models/best_optimized_model.pkl")
-embedder = SentenceTransformer("/app/models/best")
 import re
 import emoji
 app = FastAPI()
@@ -36,8 +35,7 @@ class PredictRequest(BaseModel):
 @app.post("/predict")
 def  predict(req  : PredictRequest) :
     text = clean_text(req.text)
-    embedding = embedder.encode([text])
-    predictions = int(model.predict(embedding)[0])
+    predictions = int(model.predict([text])[0])
     return {"text" : text , "prediction" : predictions}
 
     

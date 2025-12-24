@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="caa72be1-53f1-4562-b87f-f4f715cfb156" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.env" beforeDir="false" afterPath="$PROJECT_DIR$/.env" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/aero.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/csv-editor.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/csv-editor.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dbnavigator.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dbnavigator.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/dags/.gitkeep" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/.gitkeep" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/all_models_confusion_matrices.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/all_models_confusion_matrices_e5.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/best_embedding_model.pkl" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/best_optimized_model.pkl" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/chroma_db/086f3522-89f4-4757-9de0-0432d8c4b6c3/data_level0.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/chroma_db/086f3522-89f4-4757-9de0-0432d8c4b6c3/header.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/chroma_db/086f3522-89f4-4757-9de0-0432d8c4b6c3/index_metadata.pickle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/chroma_db/086f3522-89f4-4757-9de0-0432d8c4b6c3/length.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/chroma_db/086f3522-89f4-4757-9de0-0432d8c4b6c3/link_lists.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/chroma_db/33134dcc-52a3-4859-aed2-4713cdf0b991/data_level0.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/chroma_db/33134dcc-52a3-4859-aed2-4713cdf0b991/header.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/chroma_db/33134dcc-52a3-4859-aed2-4713cdf0b991/index_metadata.pickle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/chroma_db/33134dcc-52a3-4859-aed2-4713cdf0b991/length.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/chroma_db/33134dcc-52a3-4859-aed2-4713cdf0b991/link_lists.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/chroma_db/chroma.sqlite3" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/cleaned_dataset.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/confusion_matrix_best_model.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/eda_class_distribution.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/eda_text_length.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/embeddings_data.pkl" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/embeddings_data_e5.pkl" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/full_model_report.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/full_model_report_e5.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/sentiment_model.pkl" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/sentiment_model_e5.pkl" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/sentiment_model_tfidf.pkl" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/tfidf_confusion_matrix.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docker-compose.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/fastapi-batch/dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/src/fastapi-batch/dockerfile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fastapi-batch/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/fastapi-batch/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fastapi-batch/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/fastapi-batch/requirements.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fastapi_predict/dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/src/fastapi_predict/dockerfile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fastapi_predict/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/fastapi_predict/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fastapi_predict/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/fastapi_predict/requirements.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/clean_data.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/dashboard.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/generate _enbeddings_e5.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/generate_embeddings.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/load_and_eda.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/optimize_model.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/populate_chromadb.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/train_model.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sql/init.sql" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;YounessBoumeshouli&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/YounessBoumeshouli/aero.git",
+    "accountId": "9fbcaedd-6228-451c-bdb2-af2b9e24e1ce"
+  }
+}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="37APs8fOKryWOqm4JiCMEqdG0X6" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/boume/Briefs/AeroNe/src/models&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\boume\Briefs\AeroNe\src\models" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="main" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="AeroNe" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/main.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-ce6832f46686-7b97d883f26b-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.25557.178" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="caa72be1-53f1-4562-b87f-f4f715cfb156" name="Changes" comment="" />
+      <created>1766343106454</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1766343106454</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="jupyter-line">
+          <url>file://$PROJECT_DIR$/src/data_processing.ipynb</url>
+          <line>5</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="jupyter-line">
+          <url>file://$PROJECT_DIR$/src/data_processing.ipynb</url>
+          <line>455</line>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
